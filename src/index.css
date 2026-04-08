@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F5F5F0;
+  --color-accent: #FFB800;
+  --font-bauhaus: "Space Grotesk", sans-serif;
+  
+  --border-width-thick: 2px;
+  --border-width-heavy: 4px;
+}
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+  body {
+    @apply bg-cream text-black font-bauhaus antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply uppercase tracking-tight font-bold;
+  }
+
+  /* Strict Grid Borders */
+  .grid-border {
+    @apply border-black border-collapse;
+  }
+}
+
+@layer utilities {
+  .brutalist-button {
+    @apply px-6 py-3 bg-black text-cream uppercase font-bold border-none transition-none active:bg-accent active:text-black;
+  }
+
+  .brutalist-button-outline {
+    @apply px-6 py-3 border-heavy border-black text-black uppercase font-bold bg-transparent hover:bg-black hover:text-cream transition-none;
+  }
+
+  .hard-shadow {
+    box-shadow: 4px 4px 0px 0px rgba(0,0,0,1);
+  }
+  
+  .hard-border {
+    @apply border-2 border-black;
+  }
+
+  .section-padding {
+    @apply py-20 px-6 md:px-12 lg:px-20;
+  }
+}
