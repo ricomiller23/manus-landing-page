@@ -42,7 +42,7 @@ const Transformation: React.FC = () => {
           <div className="absolute -top-10 -right-10 w-40 h-40 bg-accent border-2 border-black rotate-12 opacity-10"></div>
           
           <div className="bg-accent text-black border-2 border-black px-4 py-2 inline-block self-start font-black uppercase text-[10px] tracking-widest">
-            Manus Optimized Output
+            MyndSystem™ Optimized Output
           </div>
           
           <div className="space-y-12">

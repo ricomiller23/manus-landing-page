@@ -34,23 +34,23 @@ const Hero: React.FC = () => {
               </div>
             </div>
             
-            {/* Structured Manufied Result */}
+            {/* Structured MyndSystem Result */}
             <div className="p-8 flex flex-col justify-center bg-accent text-black relative">
               <div className="absolute top-4 right-4 text-[40px] font-black opacity-10">24/7</div>
-              <div className="text-xs font-bold uppercase tracking-widest border-b-2 border-black pb-2 mb-6">Extraction Complete</div>
+              <div className="text-xs font-bold uppercase tracking-widest border-b-2 border-black pb-2 mb-6">Selection Active</div>
               <div className="space-y-6">
                 <div>
-                  <div className="font-black text-sm uppercase mb-1">Coordinated Platform</div>
-                  <p className="text-xs font-bold leading-tight">Support your brain's natural daily cycle—enhancing performance while awake and accelerating repair while asleep.</p>
+                  <div className="font-black text-sm uppercase mb-1">MyndSystem™ Platform</div>
+                  <p className="text-xs font-bold leading-tight">Coordinated formulas designed to support how your brain thinks, focuses, and performs under real-world demand.</p>
                 </div>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="border-2 border-black p-3 bg-white">
-                    <div className="text-[10px] font-black uppercase">Phase 01</div>
-                    <div className="text-lg font-black leading-none uppercase">Awake <br /> Performance</div>
+                    <div className="text-[10px] font-black uppercase">MyndMed™</div>
+                    <div className="text-lg font-black leading-none uppercase">Daytime <br /> Performance</div>
                   </div>
                   <div className="border-2 border-black p-3 bg-black text-white">
-                    <div className="text-[10px] font-black uppercase">Phase 02</div>
-                    <div className="text-lg font-black leading-none uppercase">Asleep <br /> Repair</div>
+                    <div className="text-[10px] font-black uppercase">MyndShield™</div>
+                    <div className="text-lg font-black leading-none uppercase">Nighttime <br /> Repair</div>
                   </div>
                 </div>
               </div>
