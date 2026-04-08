@@ -1,7 +1,9 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import TheSystem from './components/TheSystem'
 import Values from './components/Values'
 import Process from './components/Process'
+import Science from './components/Science'
 import Transformation from './components/Transformation'
 import Audience from './components/Audience'
 import Rationale from './components/Rationale'
@@ -14,8 +16,10 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <TheSystem />
         <Values />
         <Process />
+        <Science />
         <Transformation />
         <Audience />
         <Rationale />

@@ -5,59 +5,57 @@ const Hero: React.FC = () => {
     <section className="w-full border-b-2 border-black">
       <div className="grid grid-cols-1 lg:grid-cols-2">
         <div className="section-padding border-b-2 lg:border-b-0 lg:border-r-2 border-black flex flex-col justify-center">
+          <div className="inline-block bg-black text-cream px-3 py-1 mb-6 text-xs font-bold uppercase tracking-widest self-start">
+            Evidence-Based Intelligence
+          </div>
           <h1 className="text-5xl md:text-7xl font-bold mb-6 leading-none">
-            Turn content <br /> into usable <br /> knowledge.
+            Designed for <br /> everyone. <br />
+            <span className="text-accent underline decoration-4 underline-offset-8">24/7 Support.</span>
           </h1>
-          <p className="text-xl mb-12 max-w-md">
-            Paste a link, upload a file, or drop in text. Get structured insights in seconds.
+          <p className="text-xl mb-12 max-w-md font-medium">
+            We started by building for UFC fighters who needed real protection and recovery from repeated impacts. Now, we've optimized that same biological coordination for everyone.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <button className="brutalist-button py-4 px-8 text-lg">Try it now</button>
-            <button className="brutalist-button-outline py-4 px-8 text-lg">See example</button>
+            <button className="brutalist-button-outline py-4 px-8 text-lg">See the science</button>
           </div>
         </div>
         
-        <div className="bg-black text-cream p-0 overflow-hidden relative min-h-[400px]">
-          <div className="absolute inset-0 grid grid-cols-2">
-            {/* Raw Content Side */}
-            <div className="p-8 border-r border-cream/20 flex flex-col gap-4 opacity-50 overflow-hidden">
-              <div className="text-[10px] font-mono leading-tight">
-                [RAW_INPUT_0912]
-                "The study conducted by the Institute of Information Overload suggests that the average knowledge worker spends approximately 2.5 hours per day searching for information rather than synthesizing it. This inefficiency leads to a cumulative loss of productivity that is estimated at... [CONTINUED] ..."
-                "Note: Make sure to check the PDF for the specific metrics regarding the 2024 cohort. There's also a video recording of the interview with Dr. Chen that needs to be transcribed. The transcription is messy and contains a lot of filler words- um, like, you know..."
+        <div className="bg-black text-cream p-0 overflow-hidden relative min-h-[500px] flex items-center justify-center">
+          <div className="absolute inset-0 grid grid-rows-2 lg:grid-rows-1 lg:grid-cols-2">
+            {/* Raw Input Illustration */}
+            <div className="p-8 border-b lg:border-b-0 lg:border-r border-cream/20 opacity-40 flex flex-col justify-center overflow-hidden">
+              <div className="text-[10px] font-mono leading-tight space-y-2">
+                <p>[SOURCE: PEER_REVIEWED_JOURNAL_V42]</p>
+                <p>"Multiple researchers observed that inflammation and oxidative stress are the common denominators in cognitive decline across all cohorts, regardless of age or occupation. The destination is often the same: reduced clarity and slower thinking..."</p>
+                <div className="h-4 bg-cream/10 w-full mt-4"></div>
+                <div className="h-4 bg-cream/10 w-3/4"></div>
+                <div className="h-4 bg-cream/10 w-5/6"></div>
               </div>
-              <div className="h-2 w-full bg-cream/10"></div>
-              <div className="h-2 w-3/4 bg-cream/10"></div>
-              <div className="h-2 w-full bg-cream/10"></div>
             </div>
             
-            {/* Structured Output Side */}
-            <div className="p-8 flex flex-col gap-6 bg-accent text-black">
-              <div className="text-xs font-bold uppercase tracking-widest border-b border-black pb-2">Manus Output: Synthesis</div>
-              <div className="space-y-4">
+            {/* Structured Manufied Result */}
+            <div className="p-8 flex flex-col justify-center bg-accent text-black relative">
+              <div className="absolute top-4 right-4 text-[40px] font-black opacity-10">24/7</div>
+              <div className="text-xs font-bold uppercase tracking-widest border-b-2 border-black pb-2 mb-6">Extraction Complete</div>
+              <div className="space-y-6">
                 <div>
-                  <div className="font-bold text-sm uppercase">Key Metrics</div>
-                  <ul className="text-sm list-none space-y-1">
-                    <li>• 2.5h/day search time</li>
-                    <li>• 31% Productivity deficit</li>
-                  </ul>
+                  <div className="font-black text-sm uppercase mb-1">Coordinated Platform</div>
+                  <p className="text-xs font-bold leading-tight">Support your brain's natural daily cycle—enhancing performance while awake and accelerating repair while asleep.</p>
                 </div>
-                <div>
-                  <div className="font-bold text-sm uppercase">Actionable Steps</div>
-                  <ul className="text-sm list-none space-y-1">
-                    <li>1. Centralize source data</li>
-                    <li>2. Automate extraction</li>
-                  </ul>
-                </div>
-                <div className="mt-8 border-2 border-black p-2 text-center text-xs font-bold uppercase">
-                  Verified by AI
+                <div className="grid grid-cols-2 gap-4">
+                  <div className="border-2 border-black p-3 bg-white">
+                    <div className="text-[10px] font-black uppercase">Phase 01</div>
+                    <div className="text-lg font-black leading-none uppercase">Awake <br /> Performance</div>
+                  </div>
+                  <div className="border-2 border-black p-3 bg-black text-white">
+                    <div className="text-[10px] font-black uppercase">Phase 02</div>
+                    <div className="text-lg font-black leading-none uppercase">Asleep <br /> Repair</div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
-          
-          {/* Bauhaus Geometric Element */}
-          <div className="absolute bottom-4 right-4 w-12 h-12 bg-black border-2 border-accent"></div>
         </div>
       </div>
     </section>
